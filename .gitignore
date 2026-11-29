@@ -1,0 +1,12 @@
+# Hugo build output & caches
+/public/
+/resources/_gen/
+/assets/jsconfig.json
+hugo_stats.json
+.hugo_build.lock
+
+# OS / editor
+.DS_Store
+
+# Private talk submission draft; keep it out of this site and Git.
+/BH_India_CFP.txt
