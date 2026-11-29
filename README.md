@@ -1,6 +1,6 @@
 # Sourav Kumar's portfolio
 
-Hugo site using PaperMod. The live site is intended for `https://ph0smet.github.io/`.
+Hugo site using PaperMod. The intended site URL is `https://ph0smet.github.io/`. GitHub Pages is disabled while the site is under review.
 
 ## Local preview
 
@@ -13,6 +13,6 @@ Use `hugo server` without `-D` to preview only published content. New posts crea
 
 ## Publishing
 
-The [Pages workflow](.github/workflows/pages.yml) builds the site and deploys it whenever a commit reaches `main`. It can also be run manually in GitHub Actions. The workflow checks out PaperMod as a submodule and publishes Hugo's generated `public` directory as a Pages artifact; generated files stay out of Git.
+The [Pages workflow](.github/workflows/pages.yml) is currently manual only. It checks out PaperMod as a submodule and publishes Hugo's generated `public` directory as a Pages artifact; generated files stay out of Git.
 
-Edit the Markdown files in `content/`, preview locally, then commit and push to `main`. A published post needs `draft: false` and a date that is not in the future. Check the workflow's deploy job for the live URL.
+Edit the Markdown files in `content/` and preview locally. A published post needs `draft: false` and a date that is not in the future. After site review, re-enable GitHub Pages with GitHub Actions as the source, restore the workflow's `push` trigger for `main`, and run the workflow once. Subsequent pushes to `main` will then deploy automatically.
